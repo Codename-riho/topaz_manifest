@@ -61,9 +61,9 @@
   <project name="android_device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="tapas-playground-ssh" revision="16" />
 
   <!-- Dolby & MiuiCamera -->
-  <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="17" />
+  <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="16" />
   <project name="android_hardware_dolby" path="hardware/dolby" remote="tapas-playground" revision="lunaris" />
-  <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="17" />
+  <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="16" />
 
   <!-- Updater -->
   <remove-project name="packages_apps_Updater" />
