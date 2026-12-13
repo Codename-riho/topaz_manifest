@@ -5,6 +5,7 @@
 <remote name="tapas-playground-ssh" fetch="git@github.com:SM6225-Android-Playground" />
 <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
 <remote name="rexons-aosp" fetch="git@github.com:Rexons-AOSP-Projects" />
+<remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
     
 <!-- Device Sources -->
 <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="rexons-aosp" revision="lunaris-dt" />
@@ -67,5 +68,8 @@
 <!-- Custom Updater -->
 <remove-project name="Lunaris-AOSP/packages_apps_Updater" />
 <project name="Rexons-AOSP-Projects/lunaris_packages_apps_Updater" path="packages/apps/Updater" remote="github" revision="16" />
+
+<!-- Add-on -->
+<project path="packages/apps/KProfiles" name="android_packages_apps_KProfiles" remote="axion-devices" revision="axion" />
     
 </manifest>
