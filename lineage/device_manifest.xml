@@ -63,7 +63,7 @@
   <!-- Dolby & MiuiCamera -->
   <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="17" />
   <project name="android_hardware_dolby" path="hardware/dolby" remote="tapas-playground" revision="lunaris" />
-  <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="17" />
+  <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="16" />
 
   <!-- Add-on -->
   <project name="android_packages_apps_KProfiles" path="packages/apps/KProfiles" remote="axion-devices" revision="axion" />
