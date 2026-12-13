@@ -1,22 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- topaz_manifest | branch infinity | Project Infinity X (Android 17) -->
 <manifest>
 
-<remote name="tapas-playground" fetch="https://github.com/SM6225-Android-Playground" />
-<remote name="tapas-playground-ssh" fetch="git@github.com:SM6225-Android-Playground" />
-<remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
-<remote name="rexons-aosp" fetch="git@github.com:Rexons-AOSP-Projects" />
-<remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
-    
-<!-- Device Sources -->
-<project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="rexons-aosp" revision="infinityx-dt" />
-<project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tapas-playground" revision="16" />
-<project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tapas-playground" revision="16-gki" />
+  <!-- Remotes -->
+  <remote name="tapas-playground" fetch="https://github.com/SM6225-Android-Playground" />
+  <remote name="tapas-playground-ssh" fetch="git@github.com:SM6225-Android-Playground" />
+  <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
+  <remote name="rexons-aosp" fetch="git@github.com:Rexons-AOSP-Projects" />
+  <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
 
+  <!-- Device -->
+  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="rexons-aosp" revision="infinityx-dt" />
+  <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tapas-playground" revision="16" />
+  <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tapas-playground" revision="16-gki" />
 
-<!-- LOS Hardware Stuff -->
-<project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="tapas-playground" revision="lineage-23.2" />
-<remove-project path="hardware/qcom-caf/common" />
-<project path="hardware/qcom-caf/common" name="hardware_qcom-caf_common" groups="qcom" remote="tapas-playground" revision="16" >
+  <!-- Hardware (Xiaomi, Qualcomm CAF) -->
+  <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="tapas-playground" revision="lineage-23.2" />
+  <remove-project path="hardware/qcom-caf/common" />
+  <project name="hardware_qcom-caf_common" path="hardware/qcom-caf/common" remote="tapas-playground" revision="16" groups="qcom">
     <!-- add guard for AOSP hardware/qcom dir -->
     <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
     <!-- add guards for CAF repositories -->
@@ -47,29 +48,28 @@
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6225/Android.bp" />
     <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm6225/Android.mk" />
   </project>
-<!-- SE-Policy Stuff -->
-<project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tapas-playground" revision="17.0" />
-<project name="android_device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="tapas-playground-ssh" revision="16" />
+  <project name="android_hardware_qcom-caf_sm6225_audio_agm" path="hardware/qcom-caf/sm6225/audio/agm" remote="tapas-playground" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_audio_pal" path="hardware/qcom-caf/sm6225/audio/pal" remote="tapas-playground" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_audio_primary-hal" path="hardware/qcom-caf/sm6225/audio/primary-hal" remote="tapas-playground" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_data-ipa-cfg-mgr" path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" remote="tapas-playground" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_dataipa" path="hardware/qcom-caf/sm6225/dataipa" remote="tapas-playground" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_display" path="hardware/qcom-caf/sm6225/display" remote="tapas-playground" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_media" path="hardware/qcom-caf/sm6225/media" remote="tapas-playground" revision="16.2" />
 
-<!-- HALS -->
-<project path="hardware/qcom-caf/sm6225/audio/agm" name="android_hardware_qcom-caf_sm6225_audio_agm" remote="tapas-playground" revision="16.2" />
-<project path="hardware/qcom-caf/sm6225/audio/pal" name="android_hardware_qcom-caf_sm6225_audio_pal" remote="tapas-playground" revision="16.2" />
-<project path="hardware/qcom-caf/sm6225/audio/primary-hal" name="android_hardware_qcom-caf_sm6225_audio_primary-hal" remote="tapas-playground" revision="16.2" />
-<project path="hardware/qcom-caf/sm6225/dataipa" name="android_hardware_qcom-caf_sm6225_dataipa" remote="tapas-playground" revision="16.2" />
-<project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" name="android_hardware_qcom-caf_sm6225_data-ipa-cfg-mgr" remote="tapas-playground" revision="16.2" />
-<project path="hardware/qcom-caf/sm6225/display" name="android_hardware_qcom-caf_sm6225_display" remote="tapas-playground" revision="16.2" />
-<project path="hardware/qcom-caf/sm6225/media" name="android_hardware_qcom-caf_sm6225_media" remote="tapas-playground" revision="16.2" />
+  <!-- SEPolicy -->
+  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tapas-playground" revision="17.0" />
+  <project name="android_device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="tapas-playground-ssh" revision="16" />
 
-<!-- Dolby & MiCam -->
-<project path="hardware/dolby" name="android_hardware_dolby" remote="tapas-playground" revision="lunaris" />
-<project path="device/xiaomi/tapas-miuicamera" name="android_device_xiaomi_tapas-miuicamera" remote="tapas-playground-ssh" revision="17" />
-<project path="vendor/xiaomi/tapas-miuicamera" name="vendor_xiaomi_tapas-miuicamera" remote="tapas-playground-gitlab" revision="17" />
+  <!-- Dolby & MiuiCamera -->
+  <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="17" />
+  <project name="android_hardware_dolby" path="hardware/dolby" remote="tapas-playground" revision="lunaris" />
+  <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="17" />
 
-<!-- Costum Updater app -->
-<remove-project name="packages_apps_Updater" />
-<project name="infinityx_packages_apps_Updater" path="packages/apps/Updater" remote="rexons-aosp" revision="16" />
+  <!-- Updater -->
+  <remove-project name="packages_apps_Updater" />
+  <project name="infinityx_packages_apps_Updater" path="packages/apps/Updater" remote="rexons-aosp" revision="16" />
 
-<!-- Add-on -->
-<project path="packages/apps/KProfiles" name="android_packages_apps_KProfiles" remote="axion-devices" revision="axion" />
-    
+  <!-- Add-on -->
+  <project name="android_packages_apps_KProfiles" path="packages/apps/KProfiles" remote="axion-devices" revision="axion" />
+
 </manifest>
