@@ -8,7 +8,7 @@
   <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
   <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
   <remote name="tsar" fetch="https://github.com/Codename-riho" />
-  
+
   <!-- Device -->
   <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="tapas-playground" revision="17" />
   <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tapas-playground" revision="16" />

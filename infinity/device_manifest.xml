@@ -6,11 +6,11 @@
   <remote name="tapas-playground" fetch="https://github.com/SM6225-Android-Playground" />
   <remote name="tapas-playground-ssh" fetch="git@github.com:SM6225-Android-Playground" />
   <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
-  <remote name="rexons-aosp" fetch="git@github.com:Rexons-AOSP-Projects" />
   <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
+  <remote name="tsar" fetch="https://github.com/Codename-riho" />
 
   <!-- Device -->
-  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="rexons-aosp" revision="infinityx-dt" />
+  <project name="Rexons-AOSP-Projects/android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="github" revision="infinityx-dt" />
   <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tapas-playground" revision="16" />
   <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tapas-playground" revision="16-gki" />
 
@@ -62,12 +62,12 @@
 
   <!-- Dolby & MiuiCamera -->
   <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="17" />
-  <project name="android_hardware_dolby" path="hardware/dolby" remote="tapas-playground" revision="lunaris" />
+  <project name="android_hardware_dolby" path="hardware/dolby" remote="tsar" revision="lunaris" />
   <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="16" />
 
   <!-- Updater -->
   <remove-project name="packages_apps_Updater" />
-  <project name="infinityx_packages_apps_Updater" path="packages/apps/Updater" remote="rexons-aosp" revision="16" />
+  <project name="Rexons-AOSP-Projects/infinityx_packages_apps_Updater" path="packages/apps/Updater" remote="github" revision="16" />
 
   <!-- Add-on -->
   <project name="android_packages_apps_KProfiles" path="packages/apps/KProfiles" remote="axion-devices" revision="axion" />
