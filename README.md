@@ -31,31 +31,29 @@ cat ~/.ssh/id_ed25519.pub
 ssh -T git@github.com
 ```
 
-### 5. Clone Local Manifests
+### 5. Local Manifests (Branch `main`)
 
-Choose the branch you want to build and run the corresponding command to clone the local manifests:
+Repository ini menyimpan satu folder per ROM di branch `main`. Gunakan `<rom>/device_manifest.xml` sesuai ROM yang ingin di-build (atau gunakan `build_roms.sh` yang otomatis memilih foldernya):
 
-**For Infinity:**
 ```bash
-git clone git@github.com:Codename-riho/topaz_manifest.git -b infinity .repo/local_manifests
+git clone --depth 1 -b main git@github.com:Codename-riho/topaz_manifest.git .topaz_manifest
+mkdir -p .repo/local_manifests
+cp .topaz_manifest/<rom>/device_manifest.xml .repo/local_manifests/device_manifest.xml
 ```
 
-**For Axion:**
-```bash
-git clone git@github.com:Codename-riho/topaz_manifest.git -b axion .repo/local_manifests
-```
+| Folder (`<rom>`) | ROM | Android | Device Tree |
+|---|---|---|---|
+| `axion/` | AxionOS | 16 (`lineage-23.2`) | `Rexons-AOSP-Projects` (`axion-dt`) |
+| `lunaris/` | Lunaris AOSP | 16 (`16.2`) | `Rexons-AOSP-Projects` (`lunaris-dt`) |
+| `evolution/` | Evolution X | 17 (`cnb`) | `Rexons-AOSP-Projects` (`evolution-dt`) |
+| `infinity/` | Project Infinity X | 17 | `Rexons-AOSP-Projects` (`infinityx-dt`) |
+| `mist/` | Mist OS | 16 (`16.2`) | `Rexons-AOSP-Projects` (`mist-dt`) |
+| `lineage/` | LineageOS | 17 (`lineage-24.0`) | `SM6225-Android-Playground` (`17`) |
+| `halcyon/` | Halcyon OS | 17 (`17.0`) | `ansh-m14x` (`halcyon`) |
+| `penguin/` | PenguinOS | 17 (`celerity`) | `ansh-m14x` (`halcyon`) |
+| `crdroid/` | crDroid | 17 (`17.0`) | `SM6225-Android-Playground` (`17`) |
+| `pixelos/` | PixelOS | 17 (`seventeen`) | `SM6225-Android-Playground` (`17`) |
+| `derpfest/` | DerpFest | 17 | `ansh-m14x` (`17`) |
+| `clover/` | The Clover Project | 17 | `belowzeroiq` (`clover-17`) |
 
-**For Lunaris:**
-```bash
-git clone git@github.com:Codename-riho/topaz_manifest.git -b lunaris .repo/local_manifests
-```
-
-**For Mist:**
-```bash
-git clone git@github.com:Codename-riho/topaz_manifest.git -b mist .repo/local_manifests
-```
-
-**For Evolution:**
-```bash
-git clone git@github.com:Codename-riho/topaz_manifest.git -b evolution .repo/local_manifests
-```
+*(File `device_manifest.xml` di root berfungsi sebagai template generik Android 17. Semua manifest memakai `Codename-riho/android_hardware_dolby` branch `lunaris`.)*
