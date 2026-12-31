@@ -43,19 +43,19 @@ cp .topaz_manifest/<rom>/device_manifest.xml .repo/local_manifests/device_manife
 
 | Folder (`<rom>`) | ROM | Android | Device Tree |
 |---|---|---|---|
-| `axion/` | AxionOS | 16 (`lineage-23.2`) | `Rexons-AOSP-Projects` (`axion-dt`) |
-| `lunaris/` | Lunaris AOSP | 16 (`16.2`) | `Rexons-AOSP-Projects` (`lunaris-dt`) |
-| `evolution/` | Evolution X | 17 (`cnb`) | `Rexons-AOSP-Projects` (`evolution-dt`) |
-| `infinity/` | Project Infinity X | 17 | `Rexons-AOSP-Projects` (`infinityx-dt`) |
-| `mist/` | Mist OS | 16 (`16.2`) | `Rexons-AOSP-Projects` (`mist-dt`) |
+| `axion/` | AxionOS | 16 (`lineage-23.2`) | `Codename-riho` mirror (`axion-dt`) |
+| `lunaris/` | Lunaris AOSP | 16 (`16.2`) | `Codename-riho` mirror (`16-libperfmgr`) |
+| `evolution/` | Evolution X | 17 (`cnb`) | `Codename-riho` mirror (`evolution-dt`) |
+| `infinity/` | Project Infinity X | 17 | `Codename-riho` mirror (`infinityx-dt`) |
+| `mist/` | Mist OS | 16 (`16.2`) | `Codename-riho` mirror (`mist-dt`) |
 | `lineage/` | LineageOS | 17 (`lineage-24.0`) | `SM6225-Android-Playground` (`17`) |
-| `halcyon/` | Halcyon OS | 17 (`17.0`) | `ansh-m14x` (`halcyon`) |
-| `penguin/` | PenguinOS | 17 (`celerity`) | `ansh-m14x` (`halcyon`) |
+| `halcyon/` | Halcyon OS | 17 (`17.0`) | `Codename-riho` mirror (`halcyon`) |
+| `penguin/` | PenguinOS | 17 (`celerity`) | `Codename-riho` mirror (`halcyon`) |
 | `crdroid/` | crDroid | 17 (`17.0`) | `SM6225-Android-Playground` (`17`) |
 | `pixelos/` | PixelOS | 17 (`seventeen`) | `SM6225-Android-Playground` (`17`) |
-| `derpfest/` | DerpFest | 17 | `ansh-m14x` (`17`) |
-| `clover/` | The Clover Project | 17 | `belowzeroiq` (`clover-17`) |
+| `derpfest/` | DerpFest | 17 | `Codename-riho` mirror (`ansh-17`) |
+| `clover/` | The Clover Project | 17 | `Codename-riho` mirror (`clover-17`) |
 
 *(File `device_manifest.xml` di root berfungsi sebagai template generik Android 17. Semua manifest memakai `Codename-riho/android_hardware_dolby` branch `lunaris`.)*
 
-Perubahan dari mirror `Codename-riho` (remote `tsar`): `proprietary_vendor_xiaomi_tapas`, `android_device_xiaomi_tapas-kernel`, `android_device_xiaomi_tapas-miuicamera`, dan `android_vendor_xiaomi_tapas-miuicamera` kini diambil dari mirror Codename-riho (sebelumnya SM6225-Android-Playground/GitLab). Device tree di manifest generik, `lineage/`, `crdroid/`, `pixelos/`, dan `synkaeon/` juga dialihkan ke `Codename-riho/android_device_xiaomi_tapas` branch `17`; device tree khusus ROM (Rexons, ansh-m14x, belowzeroiq) tidak diubah. Dari `TapasKitchen/local_manifests` ditambahkan proyek opsional kernel source (`kernel/xiaomi/tapas`, grup `tapas-kernel-source`, aktifkan dengan `repo init -g tapas-kernel-source`).
+Perubahan dari mirror `Codename-riho` (remote `tsar`): `proprietary_vendor_xiaomi_tapas`, `android_device_xiaomi_tapas-kernel`, `android_device_xiaomi_tapas-miuicamera`, dan `android_vendor_xiaomi_tapas-miuicamera` kini diambil dari mirror Codename-riho (sebelumnya SM6225-Android-Playground/GitLab). Semua device tree kini dari `Codename-riho/android_device_xiaomi_tapas` (remote `tsar`): branch `17` untuk manifest generik, `lineage/`, `crdroid/`, `pixelos/`, `synkaeon/`, dan branch ROM-spesifik `axion-dt`, `evolution-dt`, `infinityx-dt`, `mist-dt`, `halcyon`, `clover-17`, `16-libperfmgr` untuk ROM masing-masing. Branch `17` milik ansh-m14x (dipakai DerpFest) diganti nama menjadi `ansh-17` agar tidak bentrok dengan branch `17` TapasKitchen di repo yang sama. Dari `TapasKitchen/local_manifests` ditambahkan proyek opsional kernel source (`kernel/xiaomi/tapas`, grup `tapas-kernel-source`, aktifkan dengan `repo init -g tapas-kernel-source`).

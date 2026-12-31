@@ -12,7 +12,7 @@
   <remote name="tapaskitchen" fetch="https://github.com/TapasKitchen" />
 
   <!-- Device -->
-  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="ansh-dt" revision="halcyon" />
+  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="tsar" revision="halcyon" />
   <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tsar" revision="16" />
   <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tsar" revision="16-gki" />
 
