@@ -8,11 +8,12 @@
   <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
   <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
   <remote name="tsar" fetch="https://github.com/Codename-riho" />
+  <remote name="tapaskitchen" fetch="https://github.com/TapasKitchen" />
 
   <!-- Device -->
   <project name="Rexons-AOSP-Projects/android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="github" revision="infinityx-dt" />
-  <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tapas-playground" revision="16" />
-  <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tapas-playground" revision="16-gki" />
+  <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tsar" revision="16" />
+  <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tsar" revision="16-gki" />
 
   <!-- Hardware (Xiaomi, Qualcomm CAF) -->
   <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="tapas-playground" revision="lineage-23.2" />
@@ -61,9 +62,9 @@
   <project name="android_device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="tapas-playground-ssh" revision="16" />
 
   <!-- Dolby & MiuiCamera -->
-  <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="17" />
+  <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tsar" revision="17" />
   <project name="android_hardware_dolby" path="hardware/dolby" remote="tsar" revision="lunaris" />
-  <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="16" />
+  <project name="android_vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tsar" revision="16" />
 
   <!-- Updater -->
   <remove-project name="packages_apps_Updater" />
@@ -71,5 +72,8 @@
 
   <!-- Add-on -->
   <project name="android_packages_apps_KProfiles" path="packages/apps/KProfiles" remote="axion-devices" revision="axion" />
+
+  <!-- Optional kernel source (+-2.7 GB), from TapasKitchen/local_manifests; enable with -g tapas-kernel-source -->
+  <project path="kernel/xiaomi/tapas" name="kernel_common-android13-5.15-lts" groups="notdefault,tapas-kernel-source" remote="tapaskitchen" revision="r34" clone-depth="1" />
 
 </manifest>

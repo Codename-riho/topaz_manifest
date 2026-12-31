@@ -57,3 +57,5 @@ cp .topaz_manifest/<rom>/device_manifest.xml .repo/local_manifests/device_manife
 | `clover/` | The Clover Project | 17 | `belowzeroiq` (`clover-17`) |
 
 *(File `device_manifest.xml` di root berfungsi sebagai template generik Android 17. Semua manifest memakai `Codename-riho/android_hardware_dolby` branch `lunaris`.)*
+
+Perubahan dari mirror `Codename-riho` (remote `tsar`): `proprietary_vendor_xiaomi_tapas`, `android_device_xiaomi_tapas-kernel`, `android_device_xiaomi_tapas-miuicamera`, dan `android_vendor_xiaomi_tapas-miuicamera` kini diambil dari mirror Codename-riho (sebelumnya SM6225-Android-Playground/GitLab). Device tree di manifest generik, `lineage/`, `crdroid/`, `pixelos/`, dan `synkaeon/` juga dialihkan ke `Codename-riho/android_device_xiaomi_tapas` branch `17`; device tree khusus ROM (Rexons, ansh-m14x, belowzeroiq) tidak diubah. Dari `TapasKitchen/local_manifests` ditambahkan proyek opsional kernel source (`kernel/xiaomi/tapas`, grup `tapas-kernel-source`, aktifkan dengan `repo init -g tapas-kernel-source`).
