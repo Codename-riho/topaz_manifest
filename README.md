@@ -48,11 +48,12 @@ cp .topaz_manifest/<rom>/device_manifest.xml .repo/local_manifests/device_manife
 | `evolution/` | Evolution X | 17 (`cnb`) | `Codename-riho` mirror (`evolution-dt`) |
 | `infinity/` | Project Infinity X | 17 | `Codename-riho` mirror (`infinityx-dt`) |
 | `mist/` | Mist OS | 16 (`16.2`) | `Codename-riho` mirror (`mist-dt`) |
-| `lineage/` | LineageOS | 17 (`lineage-24.0`) | `SM6225-Android-Playground` (`17`) |
+| `lineage/` | LineageOS | 17 (`lineage-24.0`) | `Codename-riho` mirror (`17`) |
 | `halcyon/` | Halcyon OS | 17 (`17.0`) | `Codename-riho` mirror (`halcyon`) |
 | `penguin/` | PenguinOS | 17 (`celerity`) | `Codename-riho` mirror (`halcyon`) |
-| `crdroid/` | crDroid | 17 (`17.0`) | `SM6225-Android-Playground` (`17`) |
-| `pixelos/` | PixelOS | 17 (`seventeen`) | `SM6225-Android-Playground` (`17`) |
+| `crdroid/` | crDroid | 17 (`17.0`) | `Codename-riho` mirror (`17`) |
+| `pixelos/` | PixelOS | 17 QPR2 (`seventeen-qpr2`) | `Codename-riho` mirror (`17`) |
+| `synkaeon/` | Synkaeon | 17 (`cnb`) | `Codename-riho` mirror (`17`) |
 | `derpfest/` | DerpFest | 17 | `Codename-riho` mirror (`ansh-17`) |
 | `clover/` | The Clover Project | 17 | `Codename-riho` mirror (`clover-17`) |
 
