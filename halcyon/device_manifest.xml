@@ -17,7 +17,7 @@
   <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tsar" revision="16-gki" />
 
   <!-- Hardware (Xiaomi, Qualcomm CAF) -->
-  <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="tapas-playground" revision="lineage-23.2" />
+  <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="tsar" revision="lineage-23.2" />
   <!-- Halcyon ships its own copies of these; use the tapas-playground ones instead -->
   <remove-project path="hardware/qcom-caf/common" optional="true" />
   <remove-project path="hardware/qcom-caf/sm6225/audio/agm" optional="true" />
@@ -61,16 +61,16 @@
     <!-- Halcyon ships sm6375-6.1 repos that need this namespace file -->
     <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6375-6.1/Android.bp" />
   </project>
-  <project name="android_hardware_qcom-caf_sm6225_audio_agm" path="hardware/qcom-caf/sm6225/audio/agm" remote="tapas-playground" revision="16.2" />
-  <project name="android_hardware_qcom-caf_sm6225_audio_pal" path="hardware/qcom-caf/sm6225/audio/pal" remote="tapas-playground" revision="16.2" />
-  <project name="android_hardware_qcom-caf_sm6225_audio_primary-hal" path="hardware/qcom-caf/sm6225/audio/primary-hal" remote="tapas-playground" revision="16.2" />
-  <project name="android_hardware_qcom-caf_sm6225_data-ipa-cfg-mgr" path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" remote="tapas-playground" revision="16.2" />
-  <project name="android_hardware_qcom-caf_sm6225_dataipa" path="hardware/qcom-caf/sm6225/dataipa" remote="tapas-playground" revision="16.2" />
-  <project name="android_hardware_qcom-caf_sm6225_display" path="hardware/qcom-caf/sm6225/display" remote="tapas-playground" revision="16.2" />
-  <project name="android_hardware_qcom-caf_sm6225_media" path="hardware/qcom-caf/sm6225/media" remote="tapas-playground" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_audio_agm" path="hardware/qcom-caf/sm6225/audio/agm" remote="tsar" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_audio_pal" path="hardware/qcom-caf/sm6225/audio/pal" remote="tsar" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_audio_primary-hal" path="hardware/qcom-caf/sm6225/audio/primary-hal" remote="tsar" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_data-ipa-cfg-mgr" path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" remote="tsar" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_dataipa" path="hardware/qcom-caf/sm6225/dataipa" remote="tsar" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_display" path="hardware/qcom-caf/sm6225/display" remote="tsar" revision="16.2" />
+  <project name="android_hardware_qcom-caf_sm6225_media" path="hardware/qcom-caf/sm6225/media" remote="tsar" revision="16.2" />
 
   <!-- SEPolicy -->
-  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tapas-playground" revision="17.0" />
+  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tsar" revision="17.0" />
   <project name="android_device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="tapas-playground-ssh" revision="16" />
 
   <!-- Dolby & MiuiCamera -->
@@ -83,5 +83,9 @@
 
   <!-- Optional kernel source (+-2.7 GB), from TapasKitchen/local_manifests; enable with -g tapas-kernel-source -->
   <project path="kernel/xiaomi/tapas" name="kernel_common-android13-5.15-lts" groups="notdefault,tapas-kernel-source" remote="tapaskitchen" revision="r34" clone-depth="1" />
+
+  <!-- Telephony: fork TapasKitchen (branch 17; fix DataServiceCallbackWrapper untuk blob QTI) -->
+  <remove-project path="frameworks/opt/telephony" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="tsar" revision="17" />
 
 </manifest>

@@ -53,7 +53,7 @@
   <project name="hardware_qcom-caf_sm6225" path="hardware/qcom-caf/sm6225" remote="belowzeroiq" revision="main" />
 
   <!-- SEPolicy -->
-  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tnf" revision="16.2" />
+  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tsar" revision="16.2" />
   <project name="device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="belowzeroiq" revision="16" />
 
   <!-- Dolby & MiuiCamera (dolby tsar sudah berisi LunarisDolby) -->
@@ -66,5 +66,9 @@
 
   <!-- Optional kernel source (+-2.7 GB), from TapasKitchen/local_manifests; enable with -g tapas-kernel-source -->
   <project path="kernel/xiaomi/tapas" name="kernel_common-android13-5.15-lts" groups="notdefault,tapas-kernel-source" remote="tapaskitchen" revision="r34" clone-depth="1" />
+
+  <!-- Telephony: fork TapasKitchen (branch lineage-23.2, untuk ROM A16) -->
+  <remove-project path="frameworks/opt/telephony" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="tsar" revision="lineage-23.2" />
 
 </manifest>
